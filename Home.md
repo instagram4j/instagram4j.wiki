@@ -12,6 +12,7 @@ IGClient client = IGClient.builder()
 **Actions:**
 ```java
 IGClient client = ...
+
 client.actions()
 .timeline()
 .uploadPhoto(new File("myPhoto.jpg"), "My Caption")
