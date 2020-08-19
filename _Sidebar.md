@@ -2,4 +2,4 @@ Content
 ---
 - Home
 - How to Contribute
-    - Contributing requests
+    - [Contributing Requests](https://github.com/instagram4j/instagram4j/wiki/Contributing-requests)
