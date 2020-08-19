@@ -5,4 +5,4 @@ Table of Contents
   - [Contributing Requests](https://github.com/instagram4j/instagram4j/wiki/Contributing-requests)
 - Key Concepts
   - [Feeds](https://github.com/instagram4j/instagram4j/wiki/Feeds)
-  - [Responses and apply views](https://github.com/instagram4j/instagram4j/wiki/Responses-and-applying-views)
+  - [Responses and views](https://github.com/instagram4j/instagram4j/wiki/Responses-and-applying-views)
