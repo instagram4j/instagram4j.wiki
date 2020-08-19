@@ -1,5 +1,5 @@
 Content
 ---
-Home
-How to Contribute
-- Contributing requests
+- Home
+- How to Contribute
+    - Contributing requests
