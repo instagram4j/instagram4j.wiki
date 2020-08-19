@@ -32,9 +32,6 @@ new FeedTimelineRequest().execute(client)
 })
 .join(); // block current thread until complete
 ```
-# Key concepts
-May be moved into Wiki section for detailed documentation.
-
 ## IGClient Actions
 This library contains currently a very **limited** fluent wrapper for common actions. Such actions usually are composed of multiple requests (e.g. uploading a photo), so for convenience the action is wrapped into a single call. Common requests are also wrapped. This is very **experimental** and subject to design changes at any time.
 ### *Example:*
