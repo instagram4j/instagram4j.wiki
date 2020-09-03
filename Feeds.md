@@ -28,3 +28,15 @@ while (iter.hasNext() && limit-- > 0) {
     // Recommended to wait in between iterations
 }
 ```
+# Feed items
+Usually feed items may have multiple types, such as in timeline feed where there is a mix of video, photo, and caraousel (album). In instagram4j, we polymorphically represent these different json objects into different java objects through jackson. For example, the timeline feed response has items with the base class that may be an instance of TimelineImageMedia, TimelineVideoMedia, TimelineCaraouselMedia. You must check if the current instance if of your desired choice then cast to access the instance. instagram4j provides a utility for convenience that automatically filters and maps to an instance and returns a Stream.
+
+*Example*:
+```java
+// assuming response is of FeedTimelineResponse
+// timeline feed items can be of: TimelineImageMedia, TimelineVideoMedia, or TimelineCarouselMedia
+FeedItems.of(response.getFeed_items(), TimelineImageMedia.class)
+.forEach(image -> {
+    // perform actions on images
+});
+```
