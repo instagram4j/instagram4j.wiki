@@ -18,7 +18,7 @@ client.timeline()
 ```Java
 IGClient client = ...
 // form a FeedIterator for FeedTimelineRequest
-FeedIterator<FeedTimelineResponse> iter = new FeedIterator<>(client, new FeedTimelineRequest());
+FeedIterator<FeedTimelineRequest, FeedTimelineResponse> iter = new FeedIterator<>(client, new FeedTimelineRequest());
 // setting a limit of 2 responses (initial and one paginated)
 int limit = 2;
 while (iter.hasNext() && limit-- > 0) {
