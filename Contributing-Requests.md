@@ -2,7 +2,7 @@
 Instagram may update their requests or add new ones at any time. Thus, requests creation and documentation will be an ongoing issue due to the nature of this library. The library works to emulate request execution found in (ideally the latest) Android Instagram app version. Instagram employs measures to secure against intercepts of its undocumented api by primarily using SSL pinning. Luckily, there are resources to circumvent it.
 
 ## Intercepting requests
-Please see this guide to install a patched Instagram APK on Android to allow a MITM proxy (Burp Suite) to intercept requests, [here](https://github.com/itsMoji/Instagram_SSL_Pinning). After, you are ready to document requests and begin contributing!
+Please see this guide to install a patched Instagram APK on Android to allow a MITM proxy (Burp Suite) to intercept requests, [here](https://github.com/instagram4j/instagram4j/wiki/Contributing-requests). After, you are ready to document requests and begin contributing!
 
 ## Documenting requests
 Please be sure to make note of/save endpoints, headers, request and response bodies and in what capacity in the app are they executed. An important note regarding POST requests is that the body "payload" is url encoded instead of the expected JSON payload. This is because Instagram used to sign json payload bodies, but not anymore using SIGNATURE as the signature instead. A typical post url payload will look this:
