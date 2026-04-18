@@ -1,5 +1,4 @@
-This guide shows how to use **Direct Messages (DMs)** with Instagram4j mobile API (`com.instagram4j.mobile.endpoints.direct`).  
-**The web module does not support direct messaging as of now**
+This guide shows how to use **Direct Messages (DMs)** with Instagram4j mobile API (`com.instagram4j.mobile.endpoints.direct`). **The web module does not support direct messaging as of now**
 
 
 ### 🔑 Setup
