@@ -3,7 +3,7 @@ This documentation focuses on the mobile module (com.instagram4j.mobile). The we
 Only concise, runnable-style examples for the mobile module are shown. Handle IOException and InstagramException where noted.
 
 Quick notes
-- Mobile class: com.instagram4j.mobile.instagram4j
+- Mobile class: com.instagram4j.mobile.Instagram4j
 - Many methods throw InstagramException (and some IOExceptions) — catch or propagate as needed.
 - You can create an instance either by logging in (username/password) or by reusing an existing auth token.
 
@@ -17,7 +17,7 @@ import com.instagram4j.mobile.instagram4j;
 import com.instagram4j.mobile.InstagramException;
 
 try {
-    instagram4jinsta = new instagram4j("USERNAME", "PASSWORD");
+    Instagram4j insta = new Instagram4j("USERNAME", "PASSWORD");
     // ready to use!
 } catch (IOException | InstagramException e) {
     e.printStackTrace();
@@ -26,7 +26,7 @@ try {
 
 ### Reuse an existing auth token
 ```java
-instagram4j insta = instagram4j.getInstance(AUTH_TOKEN);
+Instagram4jinsta = Instagram4j.getInstance(AUTH_TOKEN);
 ```
 
 💡 **Tip:** Save your `AUTH_TOKEN` and reuse it to avoid logging in every time.
