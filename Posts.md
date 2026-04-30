@@ -3,7 +3,7 @@ This guide shows how to work with **posts** using Instagram4j mobile API (`com.I
 
 ## 🔑 Setup
 ```java
-Instagram4j insta = Instagram4j .getInstance(AUTH_TOKEN);
+Instagram4j insta = Instagram4j.getInstance(AUTH_TOKEN);
 ```
 
 ⚠️ Most methods throw `InstagramException` (sometimes `IOException`). Always handle errors.
