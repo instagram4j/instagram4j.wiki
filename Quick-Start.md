@@ -26,7 +26,7 @@ try {
 
 ### Reuse an existing auth token
 ```java
-Instagram4jinsta = Instagram4j.getInstance(AUTH_TOKEN);
+Instagram4j insta = Instagram4j.getInstance(AUTH_TOKEN);
 ```
 
 💡 **Tip:** Save your `AUTH_TOKEN` and reuse it to avoid logging in every time.
